@@ -941,6 +941,26 @@ html[data-theme=dark] .fx-cpage .fx-field input,html[data-theme=dark] .fx-cpage 
 .fx-foot-mark{display:flex;align-items:center;justify-content:center;gap:2.2vw;width:100%;max-width:1200px;margin:10px auto 0;opacity:.09;color:#fff;font:700 calc(min(1200px,92vw) / (var(--n) * .62)) /1 var(--fx-font);letter-spacing:-.04em;white-space:nowrap}
 .fx-foot-mark img{height:1.05em;width:auto}
 .fx-nav-home{color:var(--fx-accent-text)!important}
+/* subsidiary header */
+.fx-sub-brand{display:inline-flex;align-items:center;gap:10px;color:var(--fx-text)}
+.fx-sub-brand img{height:34px;width:auto}
+.fx-sub-brand b{font:700 22px/1 var(--fx-font);letter-spacing:-.03em;white-space:nowrap}
+.fx-header.is-over-hero .fx-sub-brand{color:var(--fx-text)}
+.fx-back{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 14px 0 10px;margin-right:14px;border-radius:99px;border:1px solid var(--fx-line-strong);background:rgba(255,255,255,.5);color:var(--fx-text)!important;font:500 13px var(--fx-font);text-decoration:none;white-space:nowrap;transition:background .2s,border-color .2s}
+.fx-back:hover{border-color:var(--fx-accent);color:var(--fx-accent-text)!important}
+html[data-theme=dark] .fx-back{background:rgba(255,255,255,.06)}
+.fx-header-in:has(.fx-back) .fx-brand{margin-right:auto}
+.fx-m-back{color:var(--fx-accent-text)!important;gap:10px}
+@media (max-width:1180px){.fx-sub-brand b{font-size:19px}.fx-sub-brand img{height:28px}}
+@media (max-width:600px){.fx-back{width:38px;padding:0;justify-content:center;margin-right:8px}.fx-back span{display:none}.fx-sub-brand b{font-size:16px}.fx-sub-brand img{height:24px}}
+.fx-sb-d{display:none!important}
+html[data-theme=dark] .fx-sb-d{display:block!important}html[data-theme=dark] .fx-sb-l{display:none!important}
+.fx-back{flex:none}
+.fx-m-back{display:flex!important;flex-direction:row!important;justify-content:flex-start!important;align-items:center;font-size:18px!important}
+.fx-m-back svg{display:block!important;flex:none;opacity:1!important;transform:none!important}
+@media (max-width:600px){.fx-sub-brand{min-width:0}.fx-sub-brand b{font-size:15px;overflow:hidden;text-overflow:ellipsis}}
+@media (max-width:380px){.fx-sub-brand b{font-size:13.5px}}
+@media (max-width:600px){.fx-sub-brand{gap:6px}.fx-sub-brand b{font-size:13px;letter-spacing:-.02em}.fx-sub-brand img{height:22px}.fx-back{margin-right:4px}}
 </style></head><body><div class="page-wrapper"><main class="main">
 <header class="fx-header" id="fx-header">
 <div class="fx-header-in">
