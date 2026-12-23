@@ -1205,6 +1205,12 @@ html[data-theme=dark] .fx-bp-by img{filter:brightness(0) invert(1)}
 .fx-bl-news .fx-h2{font-size:clamp(28px,3vw,40px)!important}
 @media(max-width:1000px){.fx-bl-grid-2{grid-template-columns:1fr}}
 @media(max-width:640px){.fx-bl-grid-2 .fx-bl-card{flex-direction:column}.fx-bl-grid-2 .fx-bl-img{width:100%;aspect-ratio:16/10;min-height:0}}
+/* hangout photos: whole picture over a blurred fill */
+.fx-fit{position:relative;overflow:hidden;background:#120a0c}
+.fx-fit::before{content:"";position:absolute;inset:-30px;background:var(--bg) center/cover no-repeat;filter:blur(26px) brightness(.6) saturate(1.1);transform:scale(1.1)}
+.fx-fit>img{position:relative;z-index:0;object-fit:contain!important;transform:none!important}
+.fx-fit>.fx-pill,.fx-fit>span{z-index:2}
+.fx-bl-feat-img.fx-fit>img{position:absolute;inset:0}
 </style></head><body><div class="page-wrapper"><div class="preloader-wrap" data-wf-component-id="38a472b3-4e1f-2e81-d677-abc942d3594a" data-wf-variant-state="base"><div class="preloader-block"><div class="preloader-border-wrap"><div class="preloader-mid"><img alt="FS Holding" class="preloader-image" loading="eager" src="assets/fs/logo-dark.png"/></div><div class="preloader-border"><div class="border-top"></div><div class="border-right"></div><div class="border-bottom"></div><div class="border-left"></div></div><div class="preloader-star"><svg class="star" fill="none" id="w-node-_38a472b3-4e1f-2e81-d677-abc942d35957-42d3594a" viewbox="0 0 18 18" width="100%" xmlns="http://www.w3.org/2000/svg"><path d="M9.00389 3V15M15.0039 8.99998H3.00391" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg><svg class="star" fill="none" id="w-node-_38a472b3-4e1f-2e81-d677-abc942d35959-42d3594a" viewbox="0 0 18 18" width="100%" xmlns="http://www.w3.org/2000/svg"><path d="M9.00389 3V15M15.0039 8.99998H3.00391" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg><svg class="star" fill="none" id="w-node-_38a472b3-4e1f-2e81-d677-abc942d3595b-42d3594a" viewbox="0 0 18 18" width="100%" xmlns="http://www.w3.org/2000/svg"><path d="M9.00389 3V15M15.0039 8.99998H3.00391" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg><svg class="star" fill="none" id="w-node-_38a472b3-4e1f-2e81-d677-abc942d3595d-42d3594a" viewbox="0 0 18 18" width="100%" xmlns="http://www.w3.org/2000/svg"><path d="M9.00389 3V15M15.0039 8.99998H3.00391" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></div></div><div class="preloader-text">Build. Invest. Excel.</div></div></div><main class="main">
 <header class="fx-header" id="fx-header">
 <div class="fx-header-in">
@@ -1357,7 +1363,7 @@ html[data-theme=dark] .fx-bp-by img{filter:brightness(0) invert(1)}
 </article></div>
 <div class="fx-more"><a class="fx-btn fx-btn-dark" href="subsidiaries.html">All subsidiaries <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="18"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></div>
 </section><section animation="Section" class="home-blog" id="news"><div class="container"><a class="fx-bl-feat" data-cat="news" href="news-end-of-year-hangout.html">
-<div class="fx-bl-feat-img"><img alt="" loading="lazy" src="assets/fs/party/hangout-01.jpg"/><span class="fx-pill fx-pill-glass">Featured · Photo story · 29 photos</span></div>
+<div class="fx-bl-feat-img fx-fit" style="--bg:url('assets/fs/party/hangout-01.jpg')"><img alt="" loading="lazy" src="assets/fs/party/hangout-01.jpg"/><span class="fx-pill fx-pill-glass">Featured · Photo story · 29 photos</span></div>
 <div class="fx-bl-feat-body">
 <div class="fx-bl-meta"><span class="fx-bl-cat">Company news</span><span>December 18, 2026</span><span class="fx-bl-time"><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="14"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>2 min read</span></div>
 <h2>Closing 2026 together: our end-of-year hangout</h2>

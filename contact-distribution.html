@@ -1205,6 +1205,12 @@ html[data-theme=dark] .fx-bp-by img{filter:brightness(0) invert(1)}
 .fx-bl-news .fx-h2{font-size:clamp(28px,3vw,40px)!important}
 @media(max-width:1000px){.fx-bl-grid-2{grid-template-columns:1fr}}
 @media(max-width:640px){.fx-bl-grid-2 .fx-bl-card{flex-direction:column}.fx-bl-grid-2 .fx-bl-img{width:100%;aspect-ratio:16/10;min-height:0}}
+/* hangout photos: whole picture over a blurred fill */
+.fx-fit{position:relative;overflow:hidden;background:#120a0c}
+.fx-fit::before{content:"";position:absolute;inset:-30px;background:var(--bg) center/cover no-repeat;filter:blur(26px) brightness(.6) saturate(1.1);transform:scale(1.1)}
+.fx-fit>img{position:relative;z-index:0;object-fit:contain!important;transform:none!important}
+.fx-fit>.fx-pill,.fx-fit>span{z-index:2}
+.fx-bl-feat-img.fx-fit>img{position:absolute;inset:0}
 </style></head><body><div class="page-wrapper"><main class="main">
 <header class="fx-header" id="fx-header">
 <div class="fx-header-in">
