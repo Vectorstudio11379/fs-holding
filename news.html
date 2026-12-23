@@ -1133,6 +1133,78 @@ a.fx-lead-img{display:block}
 @media(max-width:900px){.fx-bm-hero{padding:120px 0 40px}.fx-bm-grid{grid-template-columns:1fr;gap:28px}.fx-bm-photo{max-width:460px;aspect-ratio:1}.fx-bm-others{grid-template-columns:1fr}.fx-bm-bio p{font-size:16.5px}}
 a.fx-direct{border-style:solid;text-decoration:none;color:var(--fx-accent-text);transition:transform .25s,border-color .25s}
 a.fx-direct:hover{transform:translateY(-2px);border-color:var(--fx-accent-text)}
+
+/* ---------- blog layout (v12) ---------- */
+.fx-bl-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font:500 12px/1.2 var(--fx-font);color:var(--fx-muted);letter-spacing:.02em}
+.fx-bl-cat{color:var(--fx-accent-text);text-transform:uppercase;letter-spacing:.08em;font-size:11px;font-weight:600}
+.fx-bl-time{display:inline-flex;align-items:center;gap:5px}
+.fx-bl-feat{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);border-radius:var(--fx-r);overflow:hidden;background:var(--fx-card);border:1px solid var(--fx-line);box-shadow:var(--fx-shadow);text-decoration:none;color:inherit;margin:8px 0 64px;min-height:440px}
+.fx-bl-feat-img{position:relative;overflow:hidden}
+.fx-bl-feat-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.fx-bl-feat:hover .fx-bl-feat-img img{transform:scale(1.04)}
+.fx-bl-feat-img .fx-pill,.fx-bl-img .fx-pill{position:absolute;left:18px;top:18px;z-index:1}
+.fx-bl-feat-body{display:flex;flex-direction:column;justify-content:center;gap:18px;padding:48px 48px}
+.fx-bl-feat-body h2{margin:0;font:500 clamp(26px,2.6vw,38px)/1.12 var(--fx-font);letter-spacing:-.035em;color:var(--fx-text)}
+.fx-bl-feat-body p{margin:0;font:400 17px/1.6 var(--fx-font);color:var(--fx-muted)}
+.fx-bl-feat-body .fx-btn{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;margin-top:6px}
+.fx-bl-bar{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.fx-bl-bar .fx-h2{margin:0}
+.fx-bl-filter{display:flex;flex-wrap:wrap;gap:8px}
+.fx-bl-filter button{font:500 14px/1 var(--fx-font);padding:11px 18px;border-radius:99px;border:1px solid var(--fx-line-strong);background:var(--fx-card);color:var(--fx-text);cursor:pointer;transition:all .25s}
+.fx-bl-filter button:hover{border-color:var(--fx-accent-text)}
+.fx-bl-filter button.is-on{background:var(--fx-accent,#6A0014);border-color:var(--fx-accent,#6A0014);color:#fff}
+.fx-bl-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.fx-bl-card{display:flex;flex-direction:column;border-radius:var(--fx-r);overflow:hidden;background:var(--fx-card);border:1px solid var(--fx-line);box-shadow:var(--fx-shadow);text-decoration:none;color:inherit;transition:transform .35s}
+.fx-bl-card:hover{transform:translateY(-4px)}
+.fx-bl-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--fx-surface-2)}
+.fx-bl-img img{width:100%;height:100%;object-fit:cover;transition:transform .9s}
+.fx-bl-card:hover .fx-bl-img img{transform:scale(1.05)}
+.fx-bl-body{display:flex;flex-direction:column;gap:12px;padding:24px 24px 22px;flex:1}
+.fx-bl-body h3{margin:0;font:500 21px/1.28 var(--fx-font);letter-spacing:-.02em;color:var(--fx-text)}
+.fx-bl-body p{margin:0;font:400 15px/1.6 var(--fx-font);color:var(--fx-muted)}
+.fx-bl-foot{margin-top:auto;padding-top:16px;border-top:1px solid var(--fx-line);display:flex;align-items:center;justify-content:space-between;gap:10px;font:500 13px/1 var(--fx-font);color:var(--fx-muted)}
+.fx-bl-foot .fx-link{display:inline-flex;align-items:center;gap:6px;font-size:14px}
+.fx-bl-empty{text-align:center;color:var(--fx-muted);padding:40px 0}
+.fx-bl-news{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap;padding:48px;border-radius:var(--fx-r);background:var(--fx-card);border:1px solid var(--fx-line);box-shadow:var(--fx-shadow)}
+.fx-bl-news .fx-h2{margin:10px 0 8px}.fx-bl-news .fx-lead{margin:0;max-width:520px}
+.fx-bl-news .fx-btn{display:inline-flex;align-items:center;gap:8px}
+#news .fx-bl-feat{margin:0 0 28px}
+/* article page */
+.fx-bp-head{padding:150px 0 40px}
+.fx-bp-narrow{max-width:860px}
+.fx-bp-back{display:inline-flex;align-items:center;gap:8px;font:500 14px/1 var(--fx-font);color:var(--fx-muted);text-decoration:none;margin-bottom:28px}
+.fx-bp-back:hover{color:var(--fx-accent-text)}
+.fx-bp-title{margin:18px 0 18px;font:500 clamp(34px,5vw,62px)/1.05 var(--fx-font);letter-spacing:-.045em;color:var(--fx-text)}
+.fx-bp-lede{margin:0;font:400 clamp(18px,1.6vw,21px)/1.6 var(--fx-font);color:var(--fx-muted)}
+.fx-bp-by{display:flex;align-items:center;gap:12px;margin-top:28px;padding-top:24px;border-top:1px solid var(--fx-line)}
+.fx-bp-by img{width:40px;height:40px;object-fit:contain;padding:8px;border-radius:50%;background:var(--fx-card);border:1px solid var(--fx-line)}
+.fx-bp-by b{display:block;font:600 14px/1.3 var(--fx-font);color:var(--fx-text)}.fx-bp-by small{font-size:13px;color:var(--fx-muted)}
+html[data-theme=dark] .fx-bp-by img{filter:brightness(0) invert(1)}
+.fx-bp-hero{margin:0;border-radius:var(--fx-r);overflow:hidden;aspect-ratio:21/9;box-shadow:var(--fx-shadow)}
+.fx-bp-hero img{width:100%;height:100%;object-fit:cover}
+.fx-bp-layout{display:grid;grid-template-columns:180px minmax(0,720px);justify-content:center;gap:60px;padding-top:56px;padding-bottom:90px}
+.fx-bp-side{position:relative}
+.fx-bp-share{position:sticky;top:120px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.fx-bp-share span{font:600 11px/1 var(--fx-font);letter-spacing:.1em;text-transform:uppercase;color:var(--fx-muted);margin-bottom:4px}
+.fx-bp-share a,.fx-bp-share button{width:42px;height:42px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--fx-line-strong);background:var(--fx-card);color:var(--fx-text);cursor:pointer;transition:all .25s}
+.fx-bp-share a:hover,.fx-bp-share button:hover,.fx-bp-copy.is-done{background:var(--fx-accent,#6A0014);border-color:var(--fx-accent,#6A0014);color:#fff}
+.fx-bp-body h2{margin:44px 0 12px;font:500 clamp(22px,2vw,28px)/1.25 var(--fx-font);letter-spacing:-.025em;color:var(--fx-text)}
+.fx-bp-body h2:first-child{margin-top:0}
+.fx-bp-body p{margin:0 0 18px;font:400 18px/1.8 var(--fx-font);color:var(--fx-text);opacity:.88}
+.fx-bp-cta{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:48px;padding:28px 30px;border-radius:var(--fx-r);background:var(--fx-card);border:1px solid var(--fx-line);box-shadow:var(--fx-shadow)}
+.fx-bp-cta b{display:block;font:500 19px/1.3 var(--fx-font);color:var(--fx-text)}.fx-bp-cta span{font-size:15px;color:var(--fx-muted)}
+.fx-bp-cta .fx-btn{display:inline-flex;align-items:center;gap:8px}
+@media(max-width:1000px){.fx-bl-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.fx-bl-feat{grid-template-columns:1fr;min-height:0}.fx-bl-feat-img{aspect-ratio:16/9}.fx-bl-feat-body{padding:32px 28px}
+ .fx-bp-layout{grid-template-columns:1fr;gap:28px}.fx-bp-share{position:static;flex-direction:row;align-items:center;flex-wrap:wrap}.fx-bp-share span{margin:0 6px 0 0}.fx-bp-side{order:2}}
+@media(max-width:640px){.fx-bl-grid{grid-template-columns:1fr}.fx-bp-head{padding:120px 0 28px}.fx-bp-hero{aspect-ratio:4/3}.fx-bp-body p{font-size:16.5px}.fx-bl-news{padding:30px 24px}.fx-bl-feat{margin-bottom:44px}}
+.fx-bp{display:block!important}
+.fx-bl-grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fx-bl-grid-2 .fx-bl-card{flex-direction:row}
+.fx-bl-grid-2 .fx-bl-img{width:42%;flex:none;aspect-ratio:auto;min-height:250px}
+.fx-bl-grid-2 .fx-bl-img img{position:absolute;inset:0}
+.fx-bl-news .fx-h2{font-size:clamp(28px,3vw,40px)!important}
+@media(max-width:1000px){.fx-bl-grid-2{grid-template-columns:1fr}}
+@media(max-width:640px){.fx-bl-grid-2 .fx-bl-card{flex-direction:column}.fx-bl-grid-2 .fx-bl-img{width:100%;aspect-ratio:16/10;min-height:0}}
 </style></head><body><div class="page-wrapper"><main class="main">
 <header class="fx-header" id="fx-header">
 <div class="fx-header-in">
@@ -1172,12 +1244,24 @@ a.fx-direct:hover{transform:translateY(-2px);border-color:var(--fx-accent-text)}
 <p class="fx-hero-note"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="16"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Part of the FS Holding group</p>
 </div>
 </div></div>
-</section><section animation="Section" class="home-blog" id="news"><div class="container"><div class="home-blog-wrapper"><div class="home-blog-header"><div animation="Section-Caption" class="section-top"><div class="section-caption" data-wf--section-caption--variant="base"><div class="section-caption-icon-wrap"><img alt="" class="section-caption-icon" loading="lazy" src="assets/6a95616050765dc3933b4147_book-open-02.svg"/></div><div class="section-caption-text">News</div></div><div class="section-tag" data-wf--section-tag--variant="base"><div class="section-tag-text"><img alt="" class="fx-cap-logo" src="assets/fs/shield-maroon.png"/>@FSHOLDING</div></div></div><div class="home-blog-top-wrap"><div class="blog-home-title-wrap"><h2 animation="Section-Text" class="blog-home-title">Latest from the group</h2><div animation="Section-Button"><a class="fx-btn fx-btn-dark" href="contact.html">Contact the group <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="18"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></div></div></div><div class="fx-hangout-wrap"><a class="fx-re-story fx-hangout-card" href="news-end-of-year-hangout.html">
-<div class="fx-re-img"><img alt="Guests at the FS Real Estate end-of-year hangout" loading="lazy" src="assets/fs/party/hangout-01.jpg"/><span class="fx-pill fx-pill-glass">Photo story · 28 photos</span></div>
-<div class="fx-re-body"><span class="fx-role">December 18, 2026 · FS Real Estate</span>
-<h3>Closing 2026 together: our end-of-year hangout</h3>
+</section><section animation="Section" class="home-blog" id="news"><div class="container"><a class="fx-bl-feat" data-cat="news" href="news-end-of-year-hangout.html">
+<div class="fx-bl-feat-img"><img alt="" loading="lazy" src="assets/fs/party/hangout-01.jpg"/><span class="fx-pill fx-pill-glass">Featured · Photo story · 28 photos</span></div>
+<div class="fx-bl-feat-body">
+<div class="fx-bl-meta"><span class="fx-bl-cat">Company news</span><span>December 18, 2026</span><span class="fx-bl-time"><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="14"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>2 min read</span></div>
+<h2>Closing 2026 together: our end-of-year hangout</h2>
 <p>Clients, partners, friends and family joined us for a site visit and an afternoon together to close the year.</p>
-<span class="fx-link">View the photos <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="18"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></div></a></div><div animation="Section-Slide-Three" class="blog-bottom-wrap"><div class="blog-list-wrapper w-dyn-list"><div class="blog-list home w-dyn-items" role="list"><div class="blog-item w-dyn-item" role="listitem"><div class="blog-card"><div class="blog-image-wrap"><img alt="" class="blog-image" loading="lazy" src="assets/fs/luxor.jpg"/><div class="blog-card-button-wrap"><div class="button-wrap"><a class="primary-button one w-inline-block" href="news-mount-luxor.html"><div class="primary-button-icon-wrapper one"><img alt="Solid black rounded square button with subtle gradient and three small vertical dots aligned to the top right." class="primary-button-icon-bg hide" loading="lazy" src="assets/6a927171edd2ab005c33f58f_Button-Bg-3.webp"/><div class="primary-button-icon-wrap one"><div class="primary-btn-icon-wrap"><img alt="" class="primary-button-icon-one" loading="lazy" src="assets/6ae02e58d0977cb2d6be0f03_arrow-right-05.svg"/><img alt="" class="primary-button-icon-one" loading="lazy" src="assets/6ae02e58d0977cb2d6be0f03_arrow-right-05.svg"/></div></div></div><div class="primary-button-text-wrapper one"><img alt="" class="primary-button-text-bg hero-video" loading="lazy" src="assets/6a927170d4e614d32fbc04fb_Button-Bg.webp"/><div class="primary-button-text-wrap one"><div class="primary-btn-text-wrap one"><div class="primary-button-text">Read</div><div class="primary-button-text">Read</div></div></div></div></a></div></div></div><div class="blog-card-content"><div class="blog-info-wrap"><div class="blog-info">REAL ESTATE</div><div class="blog-info-dot"></div><div class="blog-info">APR 22, 2026</div></div><div class="blog-car-title-wrap"><div class="blog-car-title"><a class="fx-blog-link" href="news-mount-luxor.html">FS Real Estate patents a game-changing luxury concept with MTV on Mount Luxor</a></div></div></div></div></div><div class="blog-item w-dyn-item" role="listitem"><div class="blog-card"><div class="blog-image-wrap"><img alt="" class="blog-image" loading="lazy" src="assets/fs/hero.jpg"/><div class="blog-card-button-wrap"><div class="button-wrap"><a class="primary-button one w-inline-block" href="contact.html"><div class="primary-button-icon-wrapper one"><img alt="Solid black rounded square button with subtle gradient and three small vertical dots aligned to the top right." class="primary-button-icon-bg hide" loading="lazy" src="assets/6a927171edd2ab005c33f58f_Button-Bg-3.webp"/><div class="primary-button-icon-wrap one"><div class="primary-btn-icon-wrap"><img alt="" class="primary-button-icon-one" loading="lazy" src="assets/6ae02e58d0977cb2d6be0f03_arrow-right-05.svg"/><img alt="" class="primary-button-icon-one" loading="lazy" src="assets/6ae02e58d0977cb2d6be0f03_arrow-right-05.svg"/></div></div></div><div class="primary-button-text-wrapper one"><img alt="" class="primary-button-text-bg hero-video" loading="lazy" src="assets/6a927170d4e614d32fbc04fb_Button-Bg.webp"/><div class="primary-button-text-wrap one"><div class="primary-btn-text-wrap one"><div class="primary-button-text">Enquire</div><div class="primary-button-text">Enquire</div></div></div></div></a></div></div></div><div class="blog-card-content"><div class="blog-info-wrap"><div class="blog-info">INVESTORS</div><div class="blog-info-dot"></div><div class="blog-info">ANNUAL REPORTS</div></div><div class="blog-car-title-wrap"><div class="blog-car-title">Built for the long term: our annual reports, financial statements and governance documents</div></div></div></div></div><div class="blog-item w-dyn-item" role="listitem"><div class="blog-card"><div class="blog-image-wrap"><img alt="" class="blog-image" loading="lazy" src="assets/fs/handshake.jpg"/><div class="blog-card-button-wrap"><div class="button-wrap"><a class="primary-button one w-inline-block" href="contact.html"><div class="primary-button-icon-wrapper one"><img alt="Solid black rounded square button with subtle gradient and three small vertical dots aligned to the top right." class="primary-button-icon-bg hide" loading="lazy" src="assets/6a927171edd2ab005c33f58f_Button-Bg-3.webp"/><div class="primary-button-icon-wrap one"><div class="primary-btn-icon-wrap"><img alt="" class="primary-button-icon-one" loading="lazy" src="assets/6ae02e58d0977cb2d6be0f03_arrow-right-05.svg"/><img alt="" class="primary-button-icon-one" loading="lazy" src="assets/6ae02e58d0977cb2d6be0f03_arrow-right-05.svg"/></div></div></div><div class="primary-button-text-wrapper one"><img alt="" class="primary-button-text-bg hero-video" loading="lazy" src="assets/6a927170d4e614d32fbc04fb_Button-Bg.webp"/><div class="primary-button-text-wrap one"><div class="primary-btn-text-wrap one"><div class="primary-button-text">Enquire</div><div class="primary-button-text">Enquire</div></div></div></div></a></div></div></div><div class="blog-card-content"><div class="blog-info-wrap"><div class="blog-info">PARTNERS</div><div class="blog-info-dot"></div><div class="blog-info">MTV</div></div><div class="blog-car-title-wrap"><div class="blog-car-title">“Their attention to detail and commitment to excellence set them apart.” Ayodele Ojo, Director, MTV</div></div></div></div></div></div></div></div></div></div></section>
+<span class="fx-btn fx-btn-primary">View the story <svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+</div>
+</a><div class="fx-bl-grid"><a class="fx-bl-card" href="news-mount-luxor.html">
+<div class="fx-bl-img"><img alt="" loading="lazy" src="assets/fs/luxor.jpg"/></div>
+<div class="fx-bl-body"><div class="fx-bl-meta"><span class="fx-bl-cat">Real Estate</span><span>APR 22, 2026</span></div><h3>FS Real Estate patents a game-changing luxury concept with MTV on Mount Luxor</h3>
+<div class="fx-bl-foot"><span class="fx-link">Read more <svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></div></div></a><a class="fx-bl-card" href="contact.html">
+<div class="fx-bl-img"><img alt="" loading="lazy" src="assets/fs/hero.jpg"/></div>
+<div class="fx-bl-body"><div class="fx-bl-meta"><span class="fx-bl-cat">Investors</span><span>Annual Reports</span></div><h3>Built for the long term: our annual reports, financial statements and governance documents</h3>
+<div class="fx-bl-foot"><span class="fx-link">Enquire <svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></div></div></a><a class="fx-bl-card" href="contact.html">
+<div class="fx-bl-img"><img alt="" loading="lazy" src="assets/fs/handshake.jpg"/></div>
+<div class="fx-bl-body"><div class="fx-bl-meta"><span class="fx-bl-cat">Partners</span><span>MTV</span></div><h3>“Their attention to detail and commitment to excellence set them apart.” Ayodele Ojo, Director, MTV</h3>
+<div class="fx-bl-foot"><span class="fx-link">Enquire <svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="16"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></div></div></a></div></div></section>
 <section class="fx-sec fx-ts-sec" id="testimonials">
 <div class="fx-wrap">
 <div class="fx-cap"><span class="fx-cap-l"><i></i>Testimonials</span><span class="fx-cap-r"><img alt="" class="fx-cap-logo" src="assets/fs/shield-maroon.png"/>@FSHOLDING</span></div>
