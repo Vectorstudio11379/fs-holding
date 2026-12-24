@@ -11,7 +11,7 @@ $SITES = [
   'distribution' => ['FS Distribution',      'info@fsdistribution.com.ng'],
   'energy'       => ['FS Integrated Energy', 'info@fsintegratedenergy.com.ng'],
 ];
-$FROM = 'noreply@fsholding.com.ng';
+$FROM = 'info@fsholding.com.ng'; // real mailbox, so bounces are not lost
 
 // Spam trap: real visitors never fill this hidden field.
 if (!empty($_POST['website'])) out(true);
